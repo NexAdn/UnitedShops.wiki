@@ -1,4 +1,4 @@
-Localization is done via the respective language files inside the `lang` subdirectory. The locale can be set in the `config.yml` via the `locale` parameter (defaults to “en_US”).
+Localization is done via the respective language files inside the `locale` subdirectory. The locale can be set in the `config.yml` via the `locale` parameter (defaults to “en_US”).
 
 The selected locale must have a file named similar or else localization will not work correctly.
 
