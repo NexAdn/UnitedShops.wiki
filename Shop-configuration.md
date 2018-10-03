@@ -11,7 +11,7 @@ In the following sections example values are the same as used in the default `sh
 ## Shops
 * Configuration key: Not of importance. The value is ignored, but must be unique in the parent compound (e.g. `myexampleshop` as the key in `shops` as the parent compound).
 * `type: shop` The type must be shop for UnitedShops to recognize this compound (e.g. `myexampleshop`) as a shop.
-* `title: STRING` The title can be chosen freely. This is what your shop is show as whenever it is referenced. A default color is applied to the title but it can be changed by manually inserting a Minecraft color code in the title.
+* `title: STRING` The title can be chosen freely. This is how your shop is shown whenever it is referenced. A default color is applied to the title but it can be changed by manually inserting a Minecraft color code in the title.
 * `icon: ITEMTYPE` The icon is an item used to display the shop in the UIs
 * `items: COMPOUND` Compound containing all items and shops subordinate to this shop.
 
