@@ -8,7 +8,7 @@ UnitedShops's configuration files are currently separated in three parts:
 * Values: `true` (enabled) / `false` (disabled)
 * This parameter controls whether or not you want to submit some general information about your server (minecraft version, OS, player count, online/offline mode, java version, ...) to bStats. If you want to do me a favor and show me that you are using UnitedShops, please set this to `true`.
 
-### iocale
+### locale
 * Values: Language code strings (e.g. `en_US`, `de_DE`, `en_AU`, ...)
 * This parameter selects the localization file to use. This file must be present in the `locale` subdirectory. See [Localization](https://github.com/NexAdn/unitedshops/wiki/Localization) for more information.
 
